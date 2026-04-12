@@ -155,6 +155,12 @@
     <Compile Include="Printers.Designer.cs">
       <DependentUpon>Printers.cs</DependentUpon>
     </Compile>
+    <Compile Include="CredentialManager.cs" />
+    <Compile Include="NetworkHelper.cs" />
+    <Compile Include="Logger.cs" />
+    <Compile Include="SoftwareEntry.cs" />
+    <Compile Include="SoftwareCatalog.cs" />
+    <Compile Include="SettingsForm.cs" />
     <Compile Include="Default.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Updater.cs">
